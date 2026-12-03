@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Adafruit_BusIO",
+    "repository": "adafruit/Adafruit_BusIO",
+    "commit": "9ebca64d828410356d1f5d23a65219fd66abacdd",
+    "release": "1.14.5",
+    "subdirectory": ""
+  },
+  {
+    "name": "Adafruit_GFX",
+    "repository": "adafruit/Adafruit-GFX-Library",
+    "commit": "126007f2c52d3238b7a1133ec14192c3d1deb8a9",
+    "release": "1.11.9",
+    "subdirectory": ""
+  },
+  {
+    "name": "ArduinoJson",
+    "repository": "bblanchon/ArduinoJson",
+    "commit": "4b00783345484b4fd4a4f89f842809ef3eee1681",
+    "release": "v6.21.3",
+    "subdirectory": ""
+  },
+  {
+    "name": "StreamUtils",
+    "repository": "bblanchon/ArduinoStreamUtils",
+    "commit": "8859ec0f742d1016c11cabd143e5b85fb021c39f",
+    "release": "8859ec0f742d1016c11cabd143e5b85fb021c39f",
+    "subdirectory": ""
+  },
+  {
+    "name": "esp_gen_qr",
+    "repository": "peteha99/esp_gen_qr",
+    "commit": "42b10388fa1163d518ea4a6a8ce85bb30205c564",
+    "release": "42b10388fa1163d518ea4a6a8ce85bb30205c564",
+    "subdirectory": ""
+  },
+  {
+    "name": "TFT_eSPI",
+    "repository": "barn53/TFT_eSPI",
+    "commit": "81ece831c0e6750f3c1ee7ab53bc2f817a9bd56b",
+    "release": "81ece831c0e6750f3c1ee7ab53bc2f817a9bd56b",
+    "subdirectory": ""
+  },
+  {
+    "name": "WiFiManager",
+    "repository": "barn53/WiFiManager",
+    "commit": "8d4a24258a413ed5cbe9e330d00ce8066f8fa610",
+    "release": "8d4a24258a413ed5cbe9e330d00ce8066f8fa610",
+    "subdirectory": ""
+  },
+  {
+    "name": "Crypto",
+    "repository": "rweather/arduinolibs",
+    "commit": "1e13ef7b244caaa1b9151d5e41c4cdb029f4ea84",
+    "release": "1e13ef7b244caaa1b9151d5e41c4cdb029f4ea84",
+    "subdirectory": "libraries/Crypto"
+  }
+]
